@@ -1,5 +1,3 @@
-# Git Protocol
-
 _A guide for programming within version control._
 
 Maintain a Repo
