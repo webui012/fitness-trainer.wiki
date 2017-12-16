@@ -1,4 +1,4 @@
-# A guide for reviewing code and having your code reviewed.
+_A guide for reviewing code and having your code reviewed._
 ## Everyone
 * Accept that many programming decisions are opinions. Discuss tradeoffs, which you prefer, and reach a resolution quickly.
 * Ask good questions; don't make demands. ("What do you think about naming this :user_id?")
